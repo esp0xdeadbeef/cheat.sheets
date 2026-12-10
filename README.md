@@ -64,6 +64,7 @@ style:
 finder:
   command: fzf
   overrides: "--with-nth 1,2,3 --preview 'echo {}' --preview-window=down:70%:wrap"
+  overrides_var: "--no-select-1"
 shell:
   command: bash
 EOF
@@ -75,6 +76,8 @@ If global fzf options are hiding columns, clear or override them:
 unset FZF_DEFAULT_OPTS
 navi
 ```
+
+If a variable such as `<url>` or `<target>` is silently filled with the only fallback value, keep `finder.overrides_var: "--no-select-1"` or export `NAVI_FZF_OVERRIDES_VAR='--no-select-1'`. That forces Navi to show the variable prompt so you can type a different value and press Tab.
 
 If you want the old behavior where the selected command is inserted into your shell prompt and you press Enter yourself, use the shell widget:
 

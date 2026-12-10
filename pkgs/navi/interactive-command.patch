@@ -130,3 +130,15 @@ diff -ruN a/shell/navi.plugin.zsh b/shell/navi.plugin.zsh
     local replacement="$last_command"
  
     if [ -z "$last_command" ]; then
+diff -ruN a/src/finder/structures.rs b/src/finder/structures.rs
+--- a/src/finder/structures.rs	1970-01-01 01:00:01.000000000 +0100
++++ b/src/finder/structures.rs	2026-07-02 00:00:00.000000000 +0200
+@@ -65,7 +65,7 @@
+         Self {
+             overrides: CONFIG.fzf_overrides_var(),
+             suggestion_type: SuggestionType::SingleRecommendation,
+-            prevent_select1: false,
++            prevent_select1: true,
+             ..Default::default()
+         }
+     }
